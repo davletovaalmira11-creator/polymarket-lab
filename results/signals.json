@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T12:11:32Z",
+ "updated": "2026-12-01T14:21:51Z",
  "scanned": 200,
  "signals": [
   {
@@ -9,12 +9,12 @@
    "outcome": "-",
    "price": 0,
    "edge": 0,
-   "note": "объём 24ч 29911 против среднего 4468",
-   "liq": 298811,
-   "v24": 29911,
+   "note": "объём 24ч 29681 против среднего 4470",
+   "liq": 299754,
+   "v24": 29681,
    "z": 0.0,
    "end": "2027-01-01",
-   "days_left": 30.5,
+   "days_left": 30.4,
    "tradeable": false
   },
   {
@@ -24,12 +24,12 @@
    "outcome": "-",
    "price": 0,
    "edge": 0,
-   "note": "объём 24ч 157043 против среднего 48688",
-   "liq": 190827,
-   "v24": 157043,
+   "note": "объём 24ч 153626 против среднего 47584",
+   "liq": 187574,
+   "v24": 153626,
    "z": 0.0,
    "end": "2027-01-01",
-   "days_left": 30.5,
+   "days_left": 30.4,
    "tradeable": false
   },
   {
@@ -39,12 +39,27 @@
    "outcome": "-",
    "price": 0,
    "edge": 0,
-   "note": "объём 24ч 88166 против среднего 14363",
-   "liq": 169541,
-   "v24": 88166,
+   "note": "объём 24ч 117016 против среднего 19250",
+   "liq": 185050,
+   "v24": 117016,
    "z": 0.0,
    "end": "2027-01-01",
-   "days_left": 30.5,
+   "days_left": 30.4,
+   "tradeable": false
+  },
+  {
+   "strategy": "vols",
+   "slug": "will-rsa-2048-be-factored-by-march-31-2027",
+   "question": "Will the RSA-2048 challenge number be factored by March 31, 2027?",
+   "outcome": "-",
+   "price": 0,
+   "edge": 0,
+   "note": "объём 24ч 105088 против среднего 16259",
+   "liq": 136646,
+   "v24": 105088,
+   "z": 0.0,
+   "end": "2027-04-01",
+   "days_left": 120.4,
    "tradeable": false
   },
   {
@@ -55,26 +70,11 @@
    "price": 0,
    "edge": 0,
    "note": "объём 24ч 53605 против среднего 8187",
-   "liq": 142201,
+   "liq": 134123,
    "v24": 53605,
    "z": 0.0,
    "end": "2027-01-01",
-   "days_left": 30.5,
-   "tradeable": false
-  },
-  {
-   "strategy": "vols",
-   "slug": "will-bitcoin-dip-to-50000-by-december-31-2026-454-325-222-878-949-487-451-853-523-111",
-   "question": "Will Bitcoin dip to $50,000 by December 31, 2026?",
-   "outcome": "-",
-   "price": 0,
-   "edge": 0,
-   "note": "объём 24ч 1654566 против среднего 320370",
-   "liq": 138223,
-   "v24": 1654566,
-   "z": 0.0,
-   "end": "2027-01-01",
-   "days_left": 30.5,
+   "days_left": 30.4,
    "tradeable": false
   }
  ]
