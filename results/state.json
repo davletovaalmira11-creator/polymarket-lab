@@ -1,5 +1,5 @@
 {
- "cash": 2170.6505851187653,
+ "cash": 2300.6288717237653,
  "positions": {
   "will-bitcoin-dip-to-50k-in-november-2026": {
    "question": "Will Bitcoin dip to $50,000 in November?",
@@ -31,7 +31,7 @@
    "outcome": "No",
    "strategy": "fav",
    "entry": 0.937,
-   "last": 0.8655,
+   "last": 0.8725,
    "shares": 155.63,
    "usd": 145.97,
    "opened": "2026-12-03T06:34:34Z",
@@ -48,18 +48,6 @@
    "usd": 145.89,
    "opened": "2026-12-03T09:18:27Z",
    "epoch": 1796289507.698279
-  },
-  "will-bitcoin-dip-to-50000-by-december-31-2026-454-325-222-878-949-487-451-853-523-111": {
-   "question": "Will Bitcoin dip to $50,000 by December 31, 2026?",
-   "slug": "will-bitcoin-dip-to-50000-by-december-31-2026-454-325-222-878-949-487-451-853-523-111",
-   "outcome": "Yes",
-   "strategy": "fav",
-   "entry": 0.882,
-   "last": 0.8545,
-   "shares": 164.59,
-   "usd": 145.32,
-   "opened": "2026-12-04T08:19:19Z",
-   "epoch": 1796372359.7434168
   }
  },
  "closed": [
@@ -2065,6 +2053,18 @@
    "strategy": "fav",
    "opened": "2026-12-02T13:25:33Z",
    "closed": "2026-12-03T06:34:32Z",
+   "reason": "стоп-лосс -10%"
+  },
+  {
+   "question": "Will Bitcoin dip to $50,000 by December 31, 2026?",
+   "slug": "will-bitcoin-dip-to-50000-by-december-31-2026-454-325-222-878-949-487-451-853-523-111",
+   "outcome": "Yes",
+   "entry": 0.882,
+   "exit": 0.7905,
+   "ret_pct": -10.57,
+   "strategy": "fav",
+   "opened": "2026-12-04T08:19:19Z",
+   "closed": "2026-12-04T12:50:05Z",
    "reason": "стоп-лосс -10%"
   }
  ],
@@ -4564,19 +4564,23 @@
   [
    "2026-12-04T11:40:32Z",
    2903.28
+  ],
+  [
+   "2026-12-04T12:50:07Z",
+   2893.71
   ]
  ],
- "runs": 627,
+ "runs": 628,
  "stats": {
-  "equity": 2903.28,
-  "cash": 2170.65,
-  "open": 5,
-  "trades": 167,
+  "equity": 2893.71,
+  "cash": 2300.63,
+  "open": 4,
+  "trades": 168,
   "wins": 77,
-  "winrate": 46.1,
-  "pnl_pct": 190.33,
-  "updated": "2026-12-04T11:40:32Z",
-  "runs": 627,
+  "winrate": 45.8,
+  "pnl_pct": 189.37,
+  "updated": "2026-12-04T12:50:07Z",
+  "runs": 628,
   "sht_open": 0,
   "sht_trades": 160,
   "sht_pnl": 1933.41
