@@ -1,23 +1,23 @@
 {
- "updated": "2026-12-04T11:09:47+00:00",
- "updated_ts": 1796382587,
+ "updated": "2026-12-04T12:15:43+00:00",
+ "updated_ts": 1796386543,
  "status": "ok",
  "last_error": null,
  "skinport": {
-  "items": 24990,
-  "total": 37642
+  "items": 24992,
+  "total": 37644
  },
  "steam": {
   "cached": 617,
-  "queue": 20799,
+  "queue": 20899,
   "fetched_this_run": 0,
   "fails": 0,
   "r429": 5
  },
  "stats": {
-  "matched": 292,
-  "passing": 70,
-  "best_roi": 65.5
+  "matched": 290,
+  "passing": 73,
+  "best_roi": 76.1
  },
  "thresholds": {
   "min_roi": 10.0,
@@ -26,30 +26,30 @@
  },
  "deals": [
   {
-   "name": "Antwerp 2022 Contenders Autograph Capsule",
-   "buy": 0.31,
-   "steam": 0.59,
-   "profit": 0.2,
-   "roi": 65.5,
-   "volume": 619,
-   "qty": 992,
-   "steam_ts": 1796361832,
-   "pass": false,
-   "steam_url": "https://steamcommunity.com/market/listings/730/Antwerp%202022%20Contenders%20Autograph%20Capsule",
-   "skinport_url": "https://skinport.com/market?search=Antwerp%202022%20Contenders%20Autograph%20Capsule"
-  },
-  {
    "name": "Sticker | s1mple (Holo) | Stockholm 2021",
-   "buy": 0.95,
+   "buy": 0.81,
    "steam": 1.64,
-   "profit": 0.48,
-   "roi": 50.1,
+   "profit": 0.62,
+   "roi": 76.1,
    "volume": 32,
    "qty": 421,
    "steam_ts": 1796356024,
-   "pass": false,
+   "pass": true,
    "steam_url": "https://steamcommunity.com/market/listings/730/Sticker%20%7C%20s1mple%20%28Holo%29%20%7C%20Stockholm%202021",
    "skinport_url": "https://skinport.com/market?search=Sticker%20%7C%20s1mple%20%28Holo%29%20%7C%20Stockholm%202021"
+  },
+  {
+   "name": "Gamma Case",
+   "buy": 1.5,
+   "steam": 2.76,
+   "profit": 0.9,
+   "roi": 60.0,
+   "volume": 1814,
+   "qty": 15169,
+   "steam_ts": 1796355912,
+   "pass": true,
+   "steam_url": "https://steamcommunity.com/market/listings/730/Gamma%20Case",
+   "skinport_url": "https://skinport.com/market?search=Gamma%20Case"
   },
   {
    "name": "Copenhagen 2024 Challengers Sticker Capsule",
@@ -78,6 +78,19 @@
    "skinport_url": "https://skinport.com/market?search=Katowice%202019%20Legends%20Autograph%20Capsule"
   },
   {
+   "name": "Antwerp 2022 Contenders Autograph Capsule",
+   "buy": 0.35,
+   "steam": 0.59,
+   "profit": 0.16,
+   "roi": 46.6,
+   "volume": 619,
+   "qty": 971,
+   "steam_ts": 1796361832,
+   "pass": false,
+   "steam_url": "https://steamcommunity.com/market/listings/730/Antwerp%202022%20Contenders%20Autograph%20Capsule",
+   "skinport_url": "https://skinport.com/market?search=Antwerp%202022%20Contenders%20Autograph%20Capsule"
+  },
+  {
    "name": "XM1014 | Zombie Offensive (Minimal Wear)",
    "buy": 0.34,
    "steam": 0.57,
@@ -89,19 +102,6 @@
    "pass": false,
    "steam_url": "https://steamcommunity.com/market/listings/730/XM1014%20%7C%20Zombie%20Offensive%20%28Minimal%20Wear%29",
    "skinport_url": "https://skinport.com/market?search=XM1014%20%7C%20Zombie%20Offensive%20%28Minimal%20Wear%29"
-  },
-  {
-   "name": "Revolver Case",
-   "buy": 1.53,
-   "steam": 2.56,
-   "profit": 0.7,
-   "roi": 45.5,
-   "volume": 1791,
-   "qty": 16015,
-   "steam_ts": 1796355953,
-   "pass": true,
-   "steam_url": "https://steamcommunity.com/market/listings/730/Revolver%20Case",
-   "skinport_url": "https://skinport.com/market?search=Revolver%20Case"
   },
   {
    "name": "Antwerp 2022 Mirage Souvenir Package",
@@ -130,6 +130,19 @@
    "skinport_url": "https://skinport.com/market?search=Paris%202023%20Ancient%20Souvenir%20Package"
   },
   {
+   "name": "Revolver Case",
+   "buy": 1.55,
+   "steam": 2.56,
+   "profit": 0.68,
+   "roi": 43.6,
+   "volume": 1791,
+   "qty": 15958,
+   "steam_ts": 1796355953,
+   "pass": true,
+   "steam_url": "https://steamcommunity.com/market/listings/730/Revolver%20Case",
+   "skinport_url": "https://skinport.com/market?search=Revolver%20Case"
+  },
+  {
    "name": "Desert Eagle | Oxide Blaze (Field-Tested)",
    "buy": 0.28,
    "steam": 0.46,
@@ -143,39 +156,13 @@
    "skinport_url": "https://skinport.com/market?search=Desert%20Eagle%20%7C%20Oxide%20Blaze%20%28Field-Tested%29"
   },
   {
-   "name": "UMP-45 | Oscillator (Field-Tested)",
-   "buy": 0.22,
-   "steam": 0.36,
-   "profit": 0.09,
-   "roi": 42.3,
-   "volume": 47,
-   "qty": 316,
-   "steam_ts": 1796318016,
-   "pass": false,
-   "steam_url": "https://steamcommunity.com/market/listings/730/UMP-45%20%7C%20Oscillator%20%28Field-Tested%29",
-   "skinport_url": "https://skinport.com/market?search=UMP-45%20%7C%20Oscillator%20%28Field-Tested%29"
-  },
-  {
-   "name": "Shadow Case",
-   "buy": 0.9,
-   "steam": 1.47,
-   "profit": 0.38,
-   "roi": 42.0,
-   "volume": 1358,
-   "qty": 18556,
-   "steam_ts": 1796356052,
-   "pass": false,
-   "steam_url": "https://steamcommunity.com/market/listings/730/Shadow%20Case",
-   "skinport_url": "https://skinport.com/market?search=Shadow%20Case"
-  },
-  {
    "name": "CS20 Case",
    "buy": 0.38,
    "steam": 0.62,
    "profit": 0.16,
    "roi": 41.9,
    "volume": 3423,
-   "qty": 35331,
+   "qty": 35335,
    "steam_ts": 1796361798,
    "pass": false,
    "steam_url": "https://steamcommunity.com/market/listings/730/CS20%20Case",
@@ -214,7 +201,7 @@
    "profit": 0.24,
    "roi": 40.9,
    "volume": 5865,
-   "qty": 48195,
+   "qty": 48197,
    "steam_ts": 1796356152,
    "pass": false,
    "steam_url": "https://steamcommunity.com/market/listings/730/Prisma%202%20Case",
@@ -232,19 +219,6 @@
    "pass": true,
    "steam_url": "https://steamcommunity.com/market/listings/730/Spectrum%20Case",
    "skinport_url": "https://skinport.com/market?search=Spectrum%20Case"
-  },
-  {
-   "name": "Spectrum 2 Case",
-   "buy": 1.65,
-   "steam": 2.66,
-   "profit": 0.66,
-   "roi": 40.2,
-   "volume": 3814,
-   "qty": 45510,
-   "steam_ts": 1796355946,
-   "pass": true,
-   "steam_url": "https://steamcommunity.com/market/listings/730/Spectrum%202%20Case",
-   "skinport_url": "https://skinport.com/market?search=Spectrum%202%20Case"
   },
   {
    "name": "Winter Offensive Weapon Case",
@@ -273,17 +247,43 @@
    "skinport_url": "https://skinport.com/market?search=MP7%20%7C%20Cirrus%20%28Field-Tested%29"
   },
   {
-   "name": "Horizon Case",
-   "buy": 0.8,
-   "steam": 1.28,
-   "profit": 0.31,
-   "roi": 39.1,
-   "volume": 3569,
-   "qty": 43426,
-   "steam_ts": 1796356068,
+   "name": "Spectrum 2 Case",
+   "buy": 1.66,
+   "steam": 2.66,
+   "profit": 0.65,
+   "roi": 39.3,
+   "volume": 3814,
+   "qty": 45501,
+   "steam_ts": 1796355946,
+   "pass": true,
+   "steam_url": "https://steamcommunity.com/market/listings/730/Spectrum%202%20Case",
+   "skinport_url": "https://skinport.com/market?search=Spectrum%202%20Case"
+  },
+  {
+   "name": "Shadow Case",
+   "buy": 0.92,
+   "steam": 1.47,
+   "profit": 0.36,
+   "roi": 38.9,
+   "volume": 1358,
+   "qty": 18555,
+   "steam_ts": 1796356052,
    "pass": false,
-   "steam_url": "https://steamcommunity.com/market/listings/730/Horizon%20Case",
-   "skinport_url": "https://skinport.com/market?search=Horizon%20Case"
+   "steam_url": "https://steamcommunity.com/market/listings/730/Shadow%20Case",
+   "skinport_url": "https://skinport.com/market?search=Shadow%20Case"
+  },
+  {
+   "name": "Rio 2022 Dust II Souvenir Package",
+   "buy": 1.93,
+   "steam": 3.08,
+   "profit": 0.75,
+   "roi": 38.8,
+   "volume": 873,
+   "qty": 2910,
+   "steam_ts": 1796347569,
+   "pass": true,
+   "steam_url": "https://steamcommunity.com/market/listings/730/Rio%202022%20Dust%20II%20Souvenir%20Package",
+   "skinport_url": "https://skinport.com/market?search=Rio%202022%20Dust%20II%20Souvenir%20Package"
   },
   {
    "name": "Operation Broken Fang Case",
@@ -364,32 +364,6 @@
    "skinport_url": "https://skinport.com/market?search=Operation%20Riptide%20Case"
   },
   {
-   "name": "Rio 2022 Dust II Souvenir Package",
-   "buy": 1.96,
-   "steam": 3.08,
-   "profit": 0.72,
-   "roi": 36.6,
-   "volume": 873,
-   "qty": 2910,
-   "steam_ts": 1796347569,
-   "pass": true,
-   "steam_url": "https://steamcommunity.com/market/listings/730/Rio%202022%20Dust%20II%20Souvenir%20Package",
-   "skinport_url": "https://skinport.com/market?search=Rio%202022%20Dust%20II%20Souvenir%20Package"
-  },
-  {
-   "name": "Gamma Case",
-   "buy": 1.76,
-   "steam": 2.76,
-   "profit": 0.64,
-   "roi": 36.4,
-   "volume": 1814,
-   "qty": 15169,
-   "steam_ts": 1796355912,
-   "pass": true,
-   "steam_url": "https://steamcommunity.com/market/listings/730/Gamma%20Case",
-   "skinport_url": "https://skinport.com/market?search=Gamma%20Case"
-  },
-  {
    "name": "Glock-18 | Clear Polymer (Field-Tested)",
    "buy": 0.3,
    "steam": 0.47,
@@ -422,7 +396,7 @@
    "profit": 4.37,
    "roi": 36.1,
    "volume": 27,
-   "qty": 609,
+   "qty": 610,
    "steam_ts": 1796347274,
    "pass": true,
    "steam_url": "https://steamcommunity.com/market/listings/730/CS%3AGO%20Weapon%20Case%202",
@@ -455,13 +429,26 @@
    "skinport_url": "https://skinport.com/market?search=Katowice%202019%20Minor%20Challengers%20Autograph%20Capsule"
   },
   {
+   "name": "Horizon Case",
+   "buy": 0.82,
+   "steam": 1.28,
+   "profit": 0.29,
+   "roi": 35.7,
+   "volume": 3569,
+   "qty": 43415,
+   "steam_ts": 1796356068,
+   "pass": false,
+   "steam_url": "https://steamcommunity.com/market/listings/730/Horizon%20Case",
+   "skinport_url": "https://skinport.com/market?search=Horizon%20Case"
+  },
+  {
    "name": "Name Tag",
    "buy": 2.91,
    "steam": 4.53,
    "profit": 1.03,
    "roi": 35.4,
    "volume": 77,
-   "qty": 855,
+   "qty": 856,
    "steam_ts": 1796347467,
    "pass": true,
    "steam_url": "https://steamcommunity.com/market/listings/730/Name%20Tag",
@@ -487,7 +474,7 @@
    "profit": 0.16,
    "roi": 35.3,
    "volume": 69,
-   "qty": 370,
+   "qty": 371,
    "steam_ts": 1796361749,
    "pass": false,
    "steam_url": "https://steamcommunity.com/market/listings/730/MP7%20%7C%20Anodized%20Navy%20%28Factory%20New%29",
@@ -669,7 +656,7 @@
    "profit": 0.76,
    "roi": 32.9,
    "volume": 200,
-   "qty": 846,
+   "qty": 845,
    "steam_ts": 1796347559,
    "pass": true,
    "steam_url": "https://steamcommunity.com/market/listings/730/M4A4%20%7C%20Tooth%20Fairy%20%28Field-Tested%29",
@@ -728,6 +715,19 @@
    "skinport_url": "https://skinport.com/market?search=Chroma%203%20Case"
   },
   {
+   "name": "Stockholm 2021 Champions Autograph Capsule",
+   "buy": 0.42,
+   "steam": 0.63,
+   "profit": 0.13,
+   "roi": 30.4,
+   "volume": 299,
+   "qty": 612,
+   "steam_ts": 1796361777,
+   "pass": false,
+   "steam_url": "https://steamcommunity.com/market/listings/730/Stockholm%202021%20Champions%20Autograph%20Capsule",
+   "skinport_url": "https://skinport.com/market?search=Stockholm%202021%20Champions%20Autograph%20Capsule"
+  },
+  {
    "name": "Sticker Capsule",
    "buy": 0.36,
    "steam": 0.54,
@@ -767,26 +767,13 @@
    "skinport_url": "https://skinport.com/market?search=Five-SeveN%20%7C%20Violent%20Daimyo%20%28Field-Tested%29"
   },
   {
-   "name": "Stockholm 2021 Champions Autograph Capsule",
-   "buy": 0.42,
-   "steam": 0.63,
-   "profit": 0.13,
-   "roi": 30.4,
-   "volume": 299,
-   "qty": 612,
-   "steam_ts": 1796361777,
-   "pass": false,
-   "steam_url": "https://steamcommunity.com/market/listings/730/Stockholm%202021%20Champions%20Autograph%20Capsule",
-   "skinport_url": "https://skinport.com/market?search=Stockholm%202021%20Champions%20Autograph%20Capsule"
-  },
-  {
    "name": "Glove Case",
    "buy": 5.53,
    "steam": 8.28,
    "profit": 1.67,
    "roi": 30.2,
    "volume": 1397,
-   "qty": 8460,
+   "qty": 8459,
    "steam_ts": 1796347363,
    "pass": true,
    "steam_url": "https://steamcommunity.com/market/listings/730/Glove%20Case",
@@ -942,7 +929,7 @@
    "profit": 0.14,
    "roi": 27.9,
    "volume": 212,
-   "qty": 535,
+   "qty": 534,
    "steam_ts": 1796361755,
    "pass": false,
    "steam_url": "https://steamcommunity.com/market/listings/730/Desert%20Eagle%20%7C%20Serpent%20Strike%20%28Minimal%20Wear%29",
@@ -1007,7 +994,7 @@
    "profit": 0.14,
    "roi": 27.1,
    "volume": 154,
-   "qty": 523,
+   "qty": 522,
    "steam_ts": 1796361758,
    "pass": false,
    "steam_url": "https://steamcommunity.com/market/listings/730/Glock-18%20%7C%20Block-18%20%28Minimal%20Wear%29",
@@ -1033,7 +1020,7 @@
    "profit": 0.13,
    "roi": 27.0,
    "volume": 77247,
-   "qty": 52794,
+   "qty": 52798,
    "steam_ts": 1796361746,
    "pass": false,
    "steam_url": "https://steamcommunity.com/market/listings/730/Dreams%20%26%20Nightmares%20Case",
@@ -1090,6 +1077,19 @@
    "pass": false,
    "steam_url": "https://steamcommunity.com/market/listings/730/M4A1-S%20%7C%20Night%20Terror%20%28Field-Tested%29",
    "skinport_url": "https://skinport.com/market?search=M4A1-S%20%7C%20Night%20Terror%20%28Field-Tested%29"
+  },
+  {
+   "name": "AK-47 | Nightwish (Field-Tested)",
+   "buy": 37.71,
+   "steam": 54.68,
+   "profit": 9.84,
+   "roi": 26.1,
+   "volume": 80,
+   "qty": 352,
+   "steam_ts": 1796347289,
+   "pass": true,
+   "steam_url": "https://steamcommunity.com/market/listings/730/AK-47%20%7C%20Nightwish%20%28Field-Tested%29",
+   "skinport_url": "https://skinport.com/market?search=AK-47%20%7C%20Nightwish%20%28Field-Tested%29"
   },
   {
    "name": "Desert Eagle | Serpent Strike (Field-Tested)",
@@ -1222,6 +1222,19 @@
    "skinport_url": "https://skinport.com/market?search=Galil%20AR%20%7C%20Control%20%28Minimal%20Wear%29"
   },
   {
+   "name": "StatTrak™ XM1014 | Zombie Offensive (Field-Tested)",
+   "buy": 0.3,
+   "steam": 0.43,
+   "profit": 0.07,
+   "roi": 24.6,
+   "volume": 53,
+   "qty": 391,
+   "steam_ts": 1796361951,
+   "pass": false,
+   "steam_url": "https://steamcommunity.com/market/listings/730/StatTrak%E2%84%A2%20XM1014%20%7C%20Zombie%20Offensive%20%28Field-Tested%29",
+   "skinport_url": "https://skinport.com/market?search=StatTrak%E2%84%A2%20XM1014%20%7C%20Zombie%20Offensive%20%28Field-Tested%29"
+  },
+  {
    "name": "AK-47 | Elite Build (Well-Worn)",
    "buy": 1.04,
    "steam": 1.49,
@@ -1261,19 +1274,6 @@
    "skinport_url": "https://skinport.com/market?search=M4A1-S%20%7C%20Night%20Terror%20%28Battle-Scarred%29"
   },
   {
-   "name": "Charm | Semi-Precious",
-   "buy": 5.54,
-   "steam": 7.9,
-   "profit": 1.33,
-   "roi": 24.0,
-   "volume": 19,
-   "qty": 369,
-   "steam_ts": 1796355871,
-   "pass": false,
-   "steam_url": "https://steamcommunity.com/market/listings/730/Charm%20%7C%20Semi-Precious",
-   "skinport_url": "https://skinport.com/market?search=Charm%20%7C%20Semi-Precious"
-  },
-  {
    "name": "Sticker | Taste Buddy (Holo)",
    "buy": 2.23,
    "steam": 3.18,
@@ -1285,6 +1285,19 @@
    "pass": true,
    "steam_url": "https://steamcommunity.com/market/listings/730/Sticker%20%7C%20Taste%20Buddy%20%28Holo%29",
    "skinport_url": "https://skinport.com/market?search=Sticker%20%7C%20Taste%20Buddy%20%28Holo%29"
+  },
+  {
+   "name": "Charm | Semi-Precious",
+   "buy": 5.54,
+   "steam": 7.9,
+   "profit": 1.33,
+   "roi": 24.0,
+   "volume": 19,
+   "qty": 370,
+   "steam_ts": 1796355871,
+   "pass": false,
+   "steam_url": "https://steamcommunity.com/market/listings/730/Charm%20%7C%20Semi-Precious",
+   "skinport_url": "https://skinport.com/market?search=Charm%20%7C%20Semi-Precious"
   },
   {
    "name": "Sticker | FURIA (Holo) | Stockholm 2021",
@@ -1365,17 +1378,17 @@
    "skinport_url": "https://skinport.com/market?search=AWP%20%7C%20Capillary%20%28Field-Tested%29"
   },
   {
-   "name": "Desert Eagle | Serpent Strike (Factory New)",
-   "buy": 0.95,
-   "steam": 1.35,
-   "profit": 0.22,
-   "roi": 23.6,
-   "volume": 105,
-   "qty": 330,
-   "steam_ts": 1796356055,
-   "pass": false,
-   "steam_url": "https://steamcommunity.com/market/listings/730/Desert%20Eagle%20%7C%20Serpent%20Strike%20%28Factory%20New%29",
-   "skinport_url": "https://skinport.com/market?search=Desert%20Eagle%20%7C%20Serpent%20Strike%20%28Factory%20New%29"
+   "name": "UMP-45 | Wild Child (Field-Tested)",
+   "buy": 2.18,
+   "steam": 3.1,
+   "profit": 0.52,
+   "roi": 23.7,
+   "volume": 131,
+   "qty": 603,
+   "steam_ts": 1796355900,
+   "pass": true,
+   "steam_url": "https://steamcommunity.com/market/listings/730/UMP-45%20%7C%20Wild%20Child%20%28Field-Tested%29",
+   "skinport_url": "https://skinport.com/market?search=UMP-45%20%7C%20Wild%20Child%20%28Field-Tested%29"
   },
   {
    "name": "Zeus x27 | Olympus (Minimal Wear)",
@@ -1415,19 +1428,6 @@
    "pass": true,
    "steam_url": "https://steamcommunity.com/market/listings/730/Enforcer%20%7C%20Phoenix",
    "skinport_url": "https://skinport.com/market?search=Enforcer%20%7C%20Phoenix"
-  },
-  {
-   "name": "AK-47 | Nightwish (Field-Tested)",
-   "buy": 38.5,
-   "steam": 54.68,
-   "profit": 9.05,
-   "roi": 23.5,
-   "volume": 80,
-   "qty": 351,
-   "steam_ts": 1796347289,
-   "pass": true,
-   "steam_url": "https://steamcommunity.com/market/listings/730/AK-47%20%7C%20Nightwish%20%28Field-Tested%29",
-   "skinport_url": "https://skinport.com/market?search=AK-47%20%7C%20Nightwish%20%28Field-Tested%29"
   },
   {
    "name": "SSG 08 | Acid Fade (Factory New)",
@@ -1519,19 +1519,6 @@
    "pass": true,
    "steam_url": "https://steamcommunity.com/market/listings/730/Michael%20Syfers%20%20%7C%20FBI%20Sniper",
    "skinport_url": "https://skinport.com/market?search=Michael%20Syfers%20%20%7C%20FBI%20Sniper"
-  },
-  {
-   "name": "UMP-45 | Oscillator (Factory New)",
-   "buy": 0.27,
-   "steam": 0.38,
-   "profit": 0.06,
-   "roi": 22.4,
-   "volume": 16,
-   "qty": 2464,
-   "steam_ts": 1796318007,
-   "pass": false,
-   "steam_url": "https://steamcommunity.com/market/listings/730/UMP-45%20%7C%20Oscillator%20%28Factory%20New%29",
-   "skinport_url": "https://skinport.com/market?search=UMP-45%20%7C%20Oscillator%20%28Factory%20New%29"
   },
   {
    "name": "3rd Commando Company | KSK",
@@ -1631,7 +1618,7 @@
    "profit": 0.07,
    "roi": 21.7,
    "volume": 886,
-   "qty": 1708,
+   "qty": 1709,
    "steam_ts": 1796361933,
    "pass": false,
    "steam_url": "https://steamcommunity.com/market/listings/730/M4A1-S%20%7C%20Emphorosaur-S%20%28Field-Tested%29",
@@ -1670,7 +1657,7 @@
    "profit": 0.16,
    "roi": 21.3,
    "volume": 63,
-   "qty": 473,
+   "qty": 472,
    "steam_ts": 1796356093,
    "pass": false,
    "steam_url": "https://steamcommunity.com/market/listings/730/M4A4%20%7C%20Turbine%20%28Field-Tested%29",
@@ -1688,6 +1675,19 @@
    "pass": true,
    "steam_url": "https://steamcommunity.com/market/listings/730/M4A1-S%20%7C%20Black%20Lotus%20%28Minimal%20Wear%29",
    "skinport_url": "https://skinport.com/market?search=M4A1-S%20%7C%20Black%20Lotus%20%28Minimal%20Wear%29"
+  },
+  {
+   "name": "Sticker | Team Liquid (Holo) | Stockholm 2021",
+   "buy": 2.36,
+   "steam": 3.29,
+   "profit": 0.5,
+   "roi": 21.2,
+   "volume": 8,
+   "qty": 422,
+   "steam_ts": 1796355909,
+   "pass": false,
+   "steam_url": "https://steamcommunity.com/market/listings/730/Sticker%20%7C%20Team%20Liquid%20%28Holo%29%20%7C%20Stockholm%202021",
+   "skinport_url": "https://skinport.com/market?search=Sticker%20%7C%20Team%20Liquid%20%28Holo%29%20%7C%20Stockholm%202021"
   },
   {
    "name": "PP-Bizon | Space Cat (Field-Tested)",
@@ -1709,24 +1709,11 @@
    "profit": 0.07,
    "roi": 21.2,
    "volume": 425,
-   "qty": 916,
+   "qty": 917,
    "steam_ts": 1796361920,
    "pass": false,
    "steam_url": "https://steamcommunity.com/market/listings/730/G3SG1%20%7C%20Dream%20Glade%20%28Field-Tested%29",
    "skinport_url": "https://skinport.com/market?search=G3SG1%20%7C%20Dream%20Glade%20%28Field-Tested%29"
-  },
-  {
-   "name": "Sticker | Team Liquid (Holo) | Stockholm 2021",
-   "buy": 2.36,
-   "steam": 3.29,
-   "profit": 0.5,
-   "roi": 21.2,
-   "volume": 8,
-   "qty": 422,
-   "steam_ts": 1796355909,
-   "pass": false,
-   "steam_url": "https://steamcommunity.com/market/listings/730/Sticker%20%7C%20Team%20Liquid%20%28Holo%29%20%7C%20Stockholm%202021",
-   "skinport_url": "https://skinport.com/market?search=Sticker%20%7C%20Team%20Liquid%20%28Holo%29%20%7C%20Stockholm%202021"
   },
   {
    "name": "M4A1-S | Nitro (Battle-Scarred)",
@@ -1794,6 +1781,32 @@
    "skinport_url": "https://skinport.com/market?search=USP-S%20%7C%20Flashback%20%28Field-Tested%29"
   },
   {
+   "name": "Stockholm 2021 Legends Sticker Capsule",
+   "buy": 0.67,
+   "steam": 0.93,
+   "profit": 0.14,
+   "roi": 20.7,
+   "volume": 151,
+   "qty": 9110,
+   "steam_ts": 1796361718,
+   "pass": false,
+   "steam_url": "https://steamcommunity.com/market/listings/730/Stockholm%202021%20Legends%20Sticker%20Capsule",
+   "skinport_url": "https://skinport.com/market?search=Stockholm%202021%20Legends%20Sticker%20Capsule"
+  },
+  {
+   "name": "Sticker | Stone Scales (Foil)",
+   "buy": 2.94,
+   "steam": 4.08,
+   "profit": 0.61,
+   "roi": 20.7,
+   "volume": 13,
+   "qty": 329,
+   "steam_ts": 1796347510,
+   "pass": false,
+   "steam_url": "https://steamcommunity.com/market/listings/730/Sticker%20%7C%20Stone%20Scales%20%28Foil%29",
+   "skinport_url": "https://skinport.com/market?search=Sticker%20%7C%20Stone%20Scales%20%28Foil%29"
+  },
+  {
    "name": "MP5-SD | Nitro (Field-Tested)",
    "buy": 1.39,
    "steam": 1.93,
@@ -1820,30 +1833,17 @@
    "skinport_url": "https://skinport.com/market?search=AK-47%20%7C%20Ice%20Coaled%20%28Minimal%20Wear%29"
   },
   {
-   "name": "Sticker | Stone Scales (Foil)",
-   "buy": 2.94,
-   "steam": 4.08,
-   "profit": 0.61,
-   "roi": 20.7,
-   "volume": 13,
-   "qty": 329,
-   "steam_ts": 1796347510,
-   "pass": false,
-   "steam_url": "https://steamcommunity.com/market/listings/730/Sticker%20%7C%20Stone%20Scales%20%28Foil%29",
-   "skinport_url": "https://skinport.com/market?search=Sticker%20%7C%20Stone%20Scales%20%28Foil%29"
-  },
-  {
-   "name": "Stockholm 2021 Legends Sticker Capsule",
-   "buy": 0.67,
-   "steam": 0.93,
-   "profit": 0.14,
-   "roi": 20.7,
-   "volume": 151,
-   "qty": 9110,
-   "steam_ts": 1796361718,
-   "pass": false,
-   "steam_url": "https://steamcommunity.com/market/listings/730/Stockholm%202021%20Legends%20Sticker%20Capsule",
-   "skinport_url": "https://skinport.com/market?search=Stockholm%202021%20Legends%20Sticker%20Capsule"
+   "name": "Operation Breakout Weapon Case",
+   "buy": 4.98,
+   "steam": 6.9,
+   "profit": 1.02,
+   "roi": 20.5,
+   "volume": 2386,
+   "qty": 38346,
+   "steam_ts": 1796347280,
+   "pass": true,
+   "steam_url": "https://steamcommunity.com/market/listings/730/Operation%20Breakout%20Weapon%20Case",
+   "skinport_url": "https://skinport.com/market?search=Operation%20Breakout%20Weapon%20Case"
   },
   {
    "name": "B Squadron Officer | SAS",
@@ -1852,7 +1852,7 @@
    "profit": 1.02,
    "roi": 20.3,
    "volume": 85,
-   "qty": 329,
+   "qty": 330,
    "steam_ts": 1796347387,
    "pass": true,
    "steam_url": "https://steamcommunity.com/market/listings/730/B%20Squadron%20Officer%20%7C%20SAS",
@@ -1870,19 +1870,6 @@
    "pass": false,
    "steam_url": "https://steamcommunity.com/market/listings/730/Anubis%20Collection%20Package",
    "skinport_url": "https://skinport.com/market?search=Anubis%20Collection%20Package"
-  },
-  {
-   "name": "Operation Breakout Weapon Case",
-   "buy": 5.0,
-   "steam": 6.9,
-   "profit": 1.0,
-   "roi": 20.0,
-   "volume": 2386,
-   "qty": 38346,
-   "steam_ts": 1796347280,
-   "pass": true,
-   "steam_url": "https://steamcommunity.com/market/listings/730/Operation%20Breakout%20Weapon%20Case",
-   "skinport_url": "https://skinport.com/market?search=Operation%20Breakout%20Weapon%20Case"
   },
   {
    "name": "Lt. Commander Ricksaw | NSWC SEAL",
@@ -1922,6 +1909,19 @@
    "pass": false,
    "steam_url": "https://steamcommunity.com/market/listings/730/Tec-9%20%7C%20Brother%20%28Minimal%20Wear%29",
    "skinport_url": "https://skinport.com/market?search=Tec-9%20%7C%20Brother%20%28Minimal%20Wear%29"
+  },
+  {
+   "name": "StatTrak™ Nova | Rising Sun (Field-Tested)",
+   "buy": 0.48,
+   "steam": 0.66,
+   "profit": 0.09,
+   "roi": 19.6,
+   "volume": 26,
+   "qty": 334,
+   "steam_ts": 1796361761,
+   "pass": false,
+   "steam_url": "https://steamcommunity.com/market/listings/730/StatTrak%E2%84%A2%20Nova%20%7C%20Rising%20Sun%20%28Field-Tested%29",
+   "skinport_url": "https://skinport.com/market?search=StatTrak%E2%84%A2%20Nova%20%7C%20Rising%20Sun%20%28Field-Tested%29"
   },
   {
    "name": "AUG | Steel Sentinel (Factory New)",
@@ -2008,7 +2008,7 @@
    "profit": 0.06,
    "roi": 18.8,
    "volume": 541,
-   "qty": 1858,
+   "qty": 1859,
    "steam_ts": 1796361996,
    "pass": false,
    "steam_url": "https://steamcommunity.com/market/listings/730/Glock-18%20%7C%20Block-18%20%28Field-Tested%29",
@@ -2099,24 +2099,11 @@
    "profit": 0.45,
    "roi": 18.2,
    "volume": 37,
-   "qty": 364,
+   "qty": 365,
    "steam_ts": 1796347562,
    "pass": false,
    "steam_url": "https://steamcommunity.com/market/listings/730/XM1014%20%7C%20XOXO%20%28Field-Tested%29",
    "skinport_url": "https://skinport.com/market?search=XM1014%20%7C%20XOXO%20%28Field-Tested%29"
-  },
-  {
-   "name": "R8 Revolver | Blaze (Factory New)",
-   "buy": 1.9,
-   "steam": 2.58,
-   "profit": 0.34,
-   "roi": 18.1,
-   "volume": 29,
-   "qty": 340,
-   "steam_ts": 1796355934,
-   "pass": false,
-   "steam_url": "https://steamcommunity.com/market/listings/730/R8%20Revolver%20%7C%20Blaze%20%28Factory%20New%29",
-   "skinport_url": "https://skinport.com/market?search=R8%20Revolver%20%7C%20Blaze%20%28Factory%20New%29"
   },
   {
    "name": "Stockholm 2021 Legends Patch Pack",
@@ -2130,6 +2117,19 @@
    "pass": false,
    "steam_url": "https://steamcommunity.com/market/listings/730/Stockholm%202021%20Legends%20Patch%20Pack",
    "skinport_url": "https://skinport.com/market?search=Stockholm%202021%20Legends%20Patch%20Pack"
+  },
+  {
+   "name": "R8 Revolver | Blaze (Factory New)",
+   "buy": 1.9,
+   "steam": 2.58,
+   "profit": 0.34,
+   "roi": 18.1,
+   "volume": 29,
+   "qty": 340,
+   "steam_ts": 1796355934,
+   "pass": false,
+   "steam_url": "https://steamcommunity.com/market/listings/730/R8%20Revolver%20%7C%20Blaze%20%28Factory%20New%29",
+   "skinport_url": "https://skinport.com/market?search=R8%20Revolver%20%7C%20Blaze%20%28Factory%20New%29"
   },
   {
    "name": "Sticker | G2 Esports (Gold) | Paris 2023",
@@ -2236,19 +2236,6 @@
    "skinport_url": "https://skinport.com/market?search=Katowice%202019%20Returning%20Challengers%20Autograph%20Capsule"
   },
   {
-   "name": "StatTrak™ Nova | Rising Sun (Field-Tested)",
-   "buy": 0.49,
-   "steam": 0.66,
-   "profit": 0.08,
-   "roi": 17.1,
-   "volume": 26,
-   "qty": 333,
-   "steam_ts": 1796361761,
-   "pass": false,
-   "steam_url": "https://steamcommunity.com/market/listings/730/StatTrak%E2%84%A2%20Nova%20%7C%20Rising%20Sun%20%28Field-Tested%29",
-   "skinport_url": "https://skinport.com/market?search=StatTrak%E2%84%A2%20Nova%20%7C%20Rising%20Sun%20%28Field-Tested%29"
-  },
-  {
    "name": "Berlin 2019 Minor Challengers Autograph Capsule",
    "buy": 1.54,
    "steam": 2.07,
@@ -2260,19 +2247,6 @@
    "pass": false,
    "steam_url": "https://steamcommunity.com/market/listings/730/Berlin%202019%20Minor%20Challengers%20Autograph%20Capsule",
    "skinport_url": "https://skinport.com/market?search=Berlin%202019%20Minor%20Challengers%20Autograph%20Capsule"
-  },
-  {
-   "name": "StatTrak™ XM1014 | Zombie Offensive (Field-Tested)",
-   "buy": 0.32,
-   "steam": 0.43,
-   "profit": 0.05,
-   "roi": 16.8,
-   "volume": 53,
-   "qty": 390,
-   "steam_ts": 1796361951,
-   "pass": false,
-   "steam_url": "https://steamcommunity.com/market/listings/730/StatTrak%E2%84%A2%20XM1014%20%7C%20Zombie%20Offensive%20%28Field-Tested%29",
-   "skinport_url": "https://skinport.com/market?search=StatTrak%E2%84%A2%20XM1014%20%7C%20Zombie%20Offensive%20%28Field-Tested%29"
   },
   {
    "name": "Desert Eagle | Tilted (Minimal Wear)",
@@ -2346,7 +2320,7 @@
    "profit": 0.51,
    "roi": 16.5,
    "volume": 212,
-   "qty": 827,
+   "qty": 826,
    "steam_ts": 1796347449,
    "pass": true,
    "steam_url": "https://steamcommunity.com/market/listings/730/AK-47%20%7C%20Searing%20Rage%20%28Field-Tested%29",
@@ -2411,7 +2385,7 @@
    "profit": 0.49,
    "roi": 16.0,
    "volume": 399,
-   "qty": 714,
+   "qty": 715,
    "steam_ts": 1796347473,
    "pass": false,
    "steam_url": "https://steamcommunity.com/market/listings/730/AK-47%20%7C%20Slate%20%28Field-Tested%29",
@@ -2476,7 +2450,7 @@
    "profit": 0.07,
    "roi": 15.3,
    "volume": 189,
-   "qty": 426,
+   "qty": 425,
    "steam_ts": 1796361792,
    "pass": false,
    "steam_url": "https://steamcommunity.com/market/listings/730/StatTrak%E2%84%A2%20USP-S%20%7C%20Ticket%20to%20Hell%20%28Field-Tested%29",
@@ -2502,7 +2476,7 @@
    "profit": 0.53,
    "roi": 15.3,
    "volume": 16,
-   "qty": 310,
+   "qty": 309,
    "steam_ts": 1796347418,
    "pass": false,
    "steam_url": "https://steamcommunity.com/market/listings/730/MP9%20%7C%20Arctic%20Tri-Tone%20%28Factory%20New%29",
@@ -2515,7 +2489,7 @@
    "profit": 17.99,
    "roi": 15.3,
    "volume": 22,
-   "qty": 295,
+   "qty": 296,
    "steam_ts": 1796347283,
    "pass": true,
    "steam_url": "https://steamcommunity.com/market/listings/730/M4A1-S%20%7C%20Fade%20%28Factory%20New%29",
@@ -2523,9 +2497,9 @@
   },
   {
    "name": "Number K | The Professionals",
-   "buy": 29.99,
+   "buy": 29.98,
    "steam": 39.73,
-   "profit": 4.56,
+   "profit": 4.57,
    "roi": 15.2,
    "volume": 41,
    "qty": 367,
@@ -2548,6 +2522,19 @@
    "skinport_url": "https://skinport.com/market?search=Fever%20Case"
   },
   {
+   "name": "Desert Eagle | Serpent Strike (Factory New)",
+   "buy": 1.02,
+   "steam": 1.35,
+   "profit": 0.15,
+   "roi": 15.1,
+   "volume": 105,
+   "qty": 329,
+   "steam_ts": 1796356055,
+   "pass": false,
+   "steam_url": "https://steamcommunity.com/market/listings/730/Desert%20Eagle%20%7C%20Serpent%20Strike%20%28Factory%20New%29",
+   "skinport_url": "https://skinport.com/market?search=Desert%20Eagle%20%7C%20Serpent%20Strike%20%28Factory%20New%29"
+  },
+  {
    "name": "FAMAS | Rapid Eye Movement (Minimal Wear)",
    "buy": 4.41,
    "steam": 5.82,
@@ -2559,19 +2546,6 @@
    "pass": true,
    "steam_url": "https://steamcommunity.com/market/listings/730/FAMAS%20%7C%20Rapid%20Eye%20Movement%20%28Minimal%20Wear%29",
    "skinport_url": "https://skinport.com/market?search=FAMAS%20%7C%20Rapid%20Eye%20Movement%20%28Minimal%20Wear%29"
-  },
-  {
-   "name": "UMP-45 | Wild Child (Field-Tested)",
-   "buy": 2.35,
-   "steam": 3.1,
-   "profit": 0.35,
-   "roi": 14.7,
-   "volume": 131,
-   "qty": 603,
-   "steam_ts": 1796355900,
-   "pass": false,
-   "steam_url": "https://steamcommunity.com/market/listings/730/UMP-45%20%7C%20Wild%20Child%20%28Field-Tested%29",
-   "skinport_url": "https://skinport.com/market?search=UMP-45%20%7C%20Wild%20Child%20%28Field-Tested%29"
   },
   {
    "name": "Sticker | Great Wave (Holo)",
@@ -2593,11 +2567,24 @@
    "profit": 0.09,
    "roi": 14.6,
    "volume": 163,
-   "qty": 312,
+   "qty": 311,
    "steam_ts": 1796356171,
    "pass": false,
    "steam_url": "https://steamcommunity.com/market/listings/730/M4A4%20%7C%20Etch%20Lord%20%28Minimal%20Wear%29",
    "skinport_url": "https://skinport.com/market?search=M4A4%20%7C%20Etch%20Lord%20%28Minimal%20Wear%29"
+  },
+  {
+   "name": "MAC-10 | Disco Tech (Field-Tested)",
+   "buy": 3.78,
+   "steam": 4.97,
+   "profit": 0.54,
+   "roi": 14.3,
+   "volume": 43,
+   "qty": 346,
+   "steam_ts": 1796347421,
+   "pass": true,
+   "steam_url": "https://steamcommunity.com/market/listings/730/MAC-10%20%7C%20Disco%20Tech%20%28Field-Tested%29",
+   "skinport_url": "https://skinport.com/market?search=MAC-10%20%7C%20Disco%20Tech%20%28Field-Tested%29"
   },
   {
    "name": "M4A4 | Magnesium (Field-Tested)",
@@ -2691,19 +2678,6 @@
    "skinport_url": "https://skinport.com/market?search=P250%20%7C%20Visions%20%28Field-Tested%29"
   },
   {
-   "name": "AK-47 | Elite Build (Field-Tested)",
-   "buy": 1.33,
-   "steam": 1.74,
-   "profit": 0.18,
-   "roi": 13.8,
-   "volume": 230,
-   "qty": 549,
-   "steam_ts": 1796356018,
-   "pass": false,
-   "steam_url": "https://steamcommunity.com/market/listings/730/AK-47%20%7C%20Elite%20Build%20%28Field-Tested%29",
-   "skinport_url": "https://skinport.com/market?search=AK-47%20%7C%20Elite%20Build%20%28Field-Tested%29"
-  },
-  {
    "name": "Sticker | Virtus.Pro (Holo) | Stockholm 2021",
    "buy": 3.4,
    "steam": 4.45,
@@ -2715,6 +2689,19 @@
    "pass": false,
    "steam_url": "https://steamcommunity.com/market/listings/730/Sticker%20%7C%20Virtus.Pro%20%28Holo%29%20%7C%20Stockholm%202021",
    "skinport_url": "https://skinport.com/market?search=Sticker%20%7C%20Virtus.Pro%20%28Holo%29%20%7C%20Stockholm%202021"
+  },
+  {
+   "name": "AK-47 | Elite Build (Field-Tested)",
+   "buy": 1.33,
+   "steam": 1.74,
+   "profit": 0.18,
+   "roi": 13.8,
+   "volume": 230,
+   "qty": 549,
+   "steam_ts": 1796356018,
+   "pass": false,
+   "steam_url": "https://steamcommunity.com/market/listings/730/AK-47%20%7C%20Elite%20Build%20%28Field-Tested%29",
+   "skinport_url": "https://skinport.com/market?search=AK-47%20%7C%20Elite%20Build%20%28Field-Tested%29"
   },
   {
    "name": "StatTrak™ Glock-18 | Block-18 (Field-Tested)",
@@ -2827,7 +2814,7 @@
    "profit": 0.1,
    "roi": 13.0,
    "volume": 164,
-   "qty": 522,
+   "qty": 523,
    "steam_ts": 1796356102,
    "pass": false,
    "steam_url": "https://steamcommunity.com/market/listings/730/Glock-18%20%7C%20Candy%20Apple%20%28Minimal%20Wear%29",
@@ -2873,19 +2860,6 @@
    "skinport_url": "https://skinport.com/market?search=PP-Bizon%20%7C%20Space%20Cat%20%28Minimal%20Wear%29"
   },
   {
-   "name": "Sticker | High Heat",
-   "buy": 0.37,
-   "steam": 0.48,
-   "profit": 0.05,
-   "roi": 12.8,
-   "volume": 341,
-   "qty": 1921,
-   "steam_ts": 1796361885,
-   "pass": false,
-   "steam_url": "https://steamcommunity.com/market/listings/730/Sticker%20%7C%20High%20Heat",
-   "skinport_url": "https://skinport.com/market?search=Sticker%20%7C%20High%20Heat"
-  },
-  {
    "name": "Glock-18 | Candy Apple (Factory New)",
    "buy": 1.21,
    "steam": 1.57,
@@ -2897,19 +2871,6 @@
    "pass": false,
    "steam_url": "https://steamcommunity.com/market/listings/730/Glock-18%20%7C%20Candy%20Apple%20%28Factory%20New%29",
    "skinport_url": "https://skinport.com/market?search=Glock-18%20%7C%20Candy%20Apple%20%28Factory%20New%29"
-  },
-  {
-   "name": "MAC-10 | Disco Tech (Field-Tested)",
-   "buy": 3.84,
-   "steam": 4.97,
-   "profit": 0.48,
-   "roi": 12.5,
-   "volume": 43,
-   "qty": 345,
-   "steam_ts": 1796347421,
-   "pass": false,
-   "steam_url": "https://steamcommunity.com/market/listings/730/MAC-10%20%7C%20Disco%20Tech%20%28Field-Tested%29",
-   "skinport_url": "https://skinport.com/market?search=MAC-10%20%7C%20Disco%20Tech%20%28Field-Tested%29"
   },
   {
    "name": "StatTrak™ P90 | Vent Rush (Field-Tested)",
@@ -2983,7 +2944,7 @@
    "profit": 2.31,
    "roi": 12.2,
    "volume": 86,
-   "qty": 493,
+   "qty": 491,
    "steam_ts": 1796355868,
    "pass": true,
    "steam_url": "https://steamcommunity.com/market/listings/730/AK-47%20%7C%20Redline%20%28Field-Tested%29",
@@ -3120,19 +3081,6 @@
    "skinport_url": "https://skinport.com/market?search=G3SG1%20%7C%20Dream%20Glade%20%28Battle-Scarred%29"
   },
   {
-   "name": "Dual Berettas | Melondrama (Field-Tested)",
-   "buy": 3.59,
-   "steam": 4.57,
-   "profit": 0.38,
-   "roi": 10.7,
-   "volume": 158,
-   "qty": 1014,
-   "steam_ts": 1796347433,
-   "pass": false,
-   "steam_url": "https://steamcommunity.com/market/listings/730/Dual%20Berettas%20%7C%20Melondrama%20%28Field-Tested%29",
-   "skinport_url": "https://skinport.com/market?search=Dual%20Berettas%20%7C%20Melondrama%20%28Field-Tested%29"
-  },
-  {
    "name": "Desert Eagle | Heat Treated (Field-Tested)",
    "buy": 0.74,
    "steam": 0.94,
@@ -3191,7 +3139,7 @@
    "profit": 0.06,
    "roi": 10.1,
    "volume": 106,
-   "qty": 410,
+   "qty": 411,
    "steam_ts": 1796361721,
    "pass": false,
    "steam_url": "https://steamcommunity.com/market/listings/730/G3SG1%20%7C%20Dream%20Glade%20%28Minimal%20Wear%29",
@@ -3250,6 +3198,19 @@
    "skinport_url": "https://skinport.com/market?search=UMP-45%20%7C%20Crimson%20Foil%20%28Field-Tested%29"
   },
   {
+   "name": "Sticker | TYLOO (Holo) | 2020 RMR",
+   "buy": 0.31,
+   "steam": 0.39,
+   "profit": 0.03,
+   "roi": 9.4,
+   "volume": 32,
+   "qty": 362,
+   "steam_ts": 1796362005,
+   "pass": false,
+   "steam_url": "https://steamcommunity.com/market/listings/730/Sticker%20%7C%20TYLOO%20%28Holo%29%20%7C%202020%20RMR",
+   "skinport_url": "https://skinport.com/market?search=Sticker%20%7C%20TYLOO%20%28Holo%29%20%7C%202020%20RMR"
+  },
+  {
    "name": "Desert Eagle | Printstream (Field-Tested)",
    "buy": 23.85,
    "steam": 30.01,
@@ -3261,19 +3222,6 @@
    "pass": false,
    "steam_url": "https://steamcommunity.com/market/listings/730/Desert%20Eagle%20%7C%20Printstream%20%28Field-Tested%29",
    "skinport_url": "https://skinport.com/market?search=Desert%20Eagle%20%7C%20Printstream%20%28Field-Tested%29"
-  },
-  {
-   "name": "Sticker | TYLOO (Holo) | 2020 RMR",
-   "buy": 0.31,
-   "steam": 0.39,
-   "profit": 0.03,
-   "roi": 9.4,
-   "volume": 32,
-   "qty": 363,
-   "steam_ts": 1796362005,
-   "pass": false,
-   "steam_url": "https://steamcommunity.com/market/listings/730/Sticker%20%7C%20TYLOO%20%28Holo%29%20%7C%202020%20RMR",
-   "skinport_url": "https://skinport.com/market?search=Sticker%20%7C%20TYLOO%20%28Holo%29%20%7C%202020%20RMR"
   },
   {
    "name": "Dual Berettas | Melondrama (Well-Worn)",
@@ -3315,6 +3263,19 @@
    "skinport_url": "https://skinport.com/market?search=Sticker%20%7C%20Gold%20Web%20%28Foil%29"
   },
   {
+   "name": "Dual Berettas | Melondrama (Field-Tested)",
+   "buy": 3.65,
+   "steam": 4.57,
+   "profit": 0.32,
+   "roi": 8.9,
+   "volume": 158,
+   "qty": 1013,
+   "steam_ts": 1796347433,
+   "pass": false,
+   "steam_url": "https://steamcommunity.com/market/listings/730/Dual%20Berettas%20%7C%20Melondrama%20%28Field-Tested%29",
+   "skinport_url": "https://skinport.com/market?search=Dual%20Berettas%20%7C%20Melondrama%20%28Field-Tested%29"
+  },
+  {
    "name": "FAMAS | Rapid Eye Movement (Field-Tested)",
    "buy": 3.63,
    "steam": 4.54,
@@ -3347,7 +3308,7 @@
    "profit": 0.22,
    "roi": 8.3,
    "volume": 127,
-   "qty": 468,
+   "qty": 469,
    "steam_ts": 1796347523,
    "pass": false,
    "steam_url": "https://steamcommunity.com/market/listings/730/M4A1-S%20%7C%20Solitude%20%28Minimal%20Wear%29",
@@ -3391,6 +3352,19 @@
    "pass": false,
    "steam_url": "https://steamcommunity.com/market/listings/730/G3SG1%20%7C%20Dream%20Glade%20%28Well-Worn%29",
    "skinport_url": "https://skinport.com/market?search=G3SG1%20%7C%20Dream%20Glade%20%28Well-Worn%29"
+  },
+  {
+   "name": "Sticker | High Heat",
+   "buy": 0.39,
+   "steam": 0.48,
+   "profit": 0.03,
+   "roi": 7.0,
+   "volume": 341,
+   "qty": 1918,
+   "steam_ts": 1796361885,
+   "pass": false,
+   "steam_url": "https://steamcommunity.com/market/listings/730/Sticker%20%7C%20High%20Heat",
+   "skinport_url": "https://skinport.com/market?search=Sticker%20%7C%20High%20Heat"
   },
   {
    "name": "Zeus x27 | Olympus (Field-Tested)",
@@ -3443,19 +3417,6 @@
    "pass": false,
    "steam_url": "https://steamcommunity.com/market/listings/730/Sticker%20%7C%20Battle%20Scarred%20%28Holo%29",
    "skinport_url": "https://skinport.com/market?search=Sticker%20%7C%20Battle%20Scarred%20%28Holo%29"
-  },
-  {
-   "name": "Sticker | Fnatic (Holo) | Paris 2023",
-   "buy": 0.58,
-   "steam": 0.7,
-   "profit": 0.03,
-   "roi": 4.9,
-   "volume": 56,
-   "qty": 511,
-   "steam_ts": 1796361823,
-   "pass": false,
-   "steam_url": "https://steamcommunity.com/market/listings/730/Sticker%20%7C%20Fnatic%20%28Holo%29%20%7C%20Paris%202023",
-   "skinport_url": "https://skinport.com/market?search=Sticker%20%7C%20Fnatic%20%28Holo%29%20%7C%20Paris%202023"
   },
   {
    "name": "Spectrum Case Key",
@@ -3562,19 +3523,6 @@
    "skinport_url": "https://skinport.com/market?search=MP7%20%7C%20Fade%20%28Factory%20New%29"
   },
   {
-   "name": "AK-47 | Searing Rage (Well-Worn)",
-   "buy": 2.91,
-   "steam": 3.39,
-   "profit": 0.04,
-   "roi": 1.3,
-   "volume": 110,
-   "qty": 314,
-   "steam_ts": 1796347489,
-   "pass": false,
-   "steam_url": "https://steamcommunity.com/market/listings/730/AK-47%20%7C%20Searing%20Rage%20%28Well-Worn%29",
-   "skinport_url": "https://skinport.com/market?search=AK-47%20%7C%20Searing%20Rage%20%28Well-Worn%29"
-  },
-  {
    "name": "UMP-45 | K.O. Factory (Well-Worn)",
    "buy": 3.18,
    "steam": 3.69,
@@ -3586,6 +3534,19 @@
    "pass": false,
    "steam_url": "https://steamcommunity.com/market/listings/730/UMP-45%20%7C%20K.O.%20Factory%20%28Well-Worn%29",
    "skinport_url": "https://skinport.com/market?search=UMP-45%20%7C%20K.O.%20Factory%20%28Well-Worn%29"
+  },
+  {
+   "name": "Sticker | Fnatic (Holo) | Paris 2023",
+   "buy": 0.61,
+   "steam": 0.7,
+   "profit": -0.0,
+   "roi": -0.2,
+   "volume": 56,
+   "qty": 507,
+   "steam_ts": 1796361823,
+   "pass": false,
+   "steam_url": "https://steamcommunity.com/market/listings/730/Sticker%20%7C%20Fnatic%20%28Holo%29%20%7C%20Paris%202023",
+   "skinport_url": "https://skinport.com/market?search=Sticker%20%7C%20Fnatic%20%28Holo%29%20%7C%20Paris%202023"
   },
   {
    "name": "AWP | Duality (Field-Tested)",
@@ -3612,6 +3573,19 @@
    "pass": false,
    "steam_url": "https://steamcommunity.com/market/listings/730/Sticker%20%7C%20Bolt%20Charge%20%28Foil%29",
    "skinport_url": "https://skinport.com/market?search=Sticker%20%7C%20Bolt%20Charge%20%28Foil%29"
+  },
+  {
+   "name": "AK-47 | Searing Rage (Well-Worn)",
+   "buy": 3.0,
+   "steam": 3.39,
+   "profit": -0.05,
+   "roi": -1.7,
+   "volume": 110,
+   "qty": 313,
+   "steam_ts": 1796347489,
+   "pass": false,
+   "steam_url": "https://steamcommunity.com/market/listings/730/AK-47%20%7C%20Searing%20Rage%20%28Well-Worn%29",
+   "skinport_url": "https://skinport.com/market?search=AK-47%20%7C%20Searing%20Rage%20%28Well-Worn%29"
   },
   {
    "name": "Sticker | Ruby Wave (Lenticular)",
@@ -3690,19 +3664,6 @@
    "pass": false,
    "steam_url": "https://steamcommunity.com/market/listings/730/Charm%20%7C%20Die-cast%20AK",
    "skinport_url": "https://skinport.com/market?search=Charm%20%7C%20Die-cast%20AK"
-  },
-  {
-   "name": "SSG 08 | Zeno (Factory New)",
-   "buy": 0.94,
-   "steam": 0.95,
-   "profit": -0.11,
-   "roi": -12.1,
-   "volume": 32,
-   "qty": 395,
-   "steam_ts": 1796356130,
-   "pass": false,
-   "steam_url": "https://steamcommunity.com/market/listings/730/SSG%2008%20%7C%20Zeno%20%28Factory%20New%29",
-   "skinport_url": "https://skinport.com/market?search=SSG%2008%20%7C%20Zeno%20%28Factory%20New%29"
   },
   {
    "name": "Sticker | Ruby Stream (Lenticular)",
@@ -3807,6 +3768,19 @@
    "pass": false,
    "steam_url": "https://steamcommunity.com/market/listings/730/Sticker%20%7C%20Bolt%20Strike%20%28Foil%29",
    "skinport_url": "https://skinport.com/market?search=Sticker%20%7C%20Bolt%20Strike%20%28Foil%29"
+  },
+  {
+   "name": "SSG 08 | Zeno (Factory New)",
+   "buy": 1.25,
+   "steam": 0.95,
+   "profit": -0.42,
+   "roi": -33.9,
+   "volume": 32,
+   "qty": 394,
+   "steam_ts": 1796356130,
+   "pass": false,
+   "steam_url": "https://steamcommunity.com/market/listings/730/SSG%2008%20%7C%20Zeno%20%28Factory%20New%29",
+   "skinport_url": "https://skinport.com/market?search=SSG%2008%20%7C%20Zeno%20%28Factory%20New%29"
   },
   {
    "name": "XM1014 | Solitude (Field-Tested)",
