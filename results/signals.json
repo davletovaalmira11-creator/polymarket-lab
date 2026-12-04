@@ -1,37 +1,7 @@
 {
- "updated": "2026-12-04T17:18:30Z",
+ "updated": "2026-12-04T18:19:42Z",
  "scanned": 200,
  "signals": [
-  {
-   "strategy": "fav",
-   "slug": "will-bitcoin-dip-to-35000-by-december-31-2026-744-877-748-219-467-465-646-211-122-947-537-552-555-361-972-954-635-887-657-996-643",
-   "question": "Will Bitcoin dip to $35,000 by December 31, 2026?",
-   "outcome": "No",
-   "price": 0.8795,
-   "edge": 0.0603,
-   "note": "фаворит (No) 88% до конца 27 дн",
-   "liq": 146909,
-   "v24": 171517,
-   "z": 0.0,
-   "end": "2027-01-01",
-   "days_left": 27.3,
-   "tradeable": true
-  },
-  {
-   "strategy": "fav",
-   "slug": "will-bitcoin-dip-to-50000-by-december-31-2026-454-325-222-878-949-487-451-853-523-111",
-   "question": "Will Bitcoin dip to $50,000 by December 31, 2026?",
-   "outcome": "Yes",
-   "price": 0.91,
-   "edge": 0.045,
-   "note": "фаворит 91% до конца 27 дн",
-   "liq": 144983,
-   "v24": 752379,
-   "z": 0.0,
-   "end": "2027-01-01",
-   "days_left": 27.3,
-   "tradeable": true
-  },
   {
    "strategy": "vols",
    "slug": "will-bitcoin-reach-170000-by-december-31-2026-335-688-943",
@@ -40,11 +10,11 @@
    "price": 0,
    "edge": 0,
    "note": "объём 24ч 7475 против среднего 2225",
-   "liq": 163543,
+   "liq": 163542,
    "v24": 7475,
    "z": 0.0,
    "end": "2027-01-01",
-   "days_left": 27.3,
+   "days_left": 27.2,
    "tradeable": false
   },
   {
@@ -55,11 +25,26 @@
    "price": 0,
    "edge": 0,
    "note": "объём 24ч 48614 против среднего 7867",
-   "liq": 156790,
+   "liq": 156832,
    "v24": 48614,
    "z": 0.0,
    "end": "2027-01-01",
-   "days_left": 27.3,
+   "days_left": 27.2,
+   "tradeable": false
+  },
+  {
+   "strategy": "vols",
+   "slug": "will-bitcoin-reach-140000-by-december-31-2026-131-829-299",
+   "question": "Will Bitcoin reach $140,000 by December 31, 2026?",
+   "outcome": "-",
+   "price": 0,
+   "edge": 0,
+   "note": "объём 24ч 13088 против среднего 3691",
+   "liq": 134571,
+   "v24": 13088,
+   "z": 0.0,
+   "end": "2027-01-01",
+   "days_left": 27.2,
    "tradeable": false
   }
  ]
