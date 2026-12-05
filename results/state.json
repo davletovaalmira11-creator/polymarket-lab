@@ -1,5 +1,5 @@
 {
- "cash": 2430.994130968765,
+ "cash": 2286.579905920327,
  "positions": {
   "will-bitcoin-dip-to-50k-in-november-2026": {
    "question": "Will Bitcoin dip to $50,000 in November?",
@@ -36,6 +36,18 @@
    "usd": 145.89,
    "opened": "2026-12-03T09:18:27Z",
    "epoch": 1796289507.698279
+  },
+  "will-satoshi-move-any-bitcoin-in-2026": {
+   "question": "Will Satoshi move any Bitcoin in 2026?",
+   "slug": "will-satoshi-move-any-bitcoin-in-2026",
+   "outcome": "No",
+   "strategy": "fav",
+   "entry": 0.798,
+   "last": 0.798,
+   "shares": 180.79,
+   "usd": 144.41,
+   "opened": "2026-12-05T15:21:26Z",
+   "epoch": 1796484086.53514
   }
  },
  "closed": [
@@ -4668,19 +4680,23 @@
   [
    "2026-12-05T14:34:17Z",
    2888.28
+  ],
+  [
+   "2026-12-05T15:21:26Z",
+   2888.14
   ]
  ],
- "runs": 653,
+ "runs": 654,
  "stats": {
-  "equity": 2888.28,
-  "cash": 2430.99,
-  "open": 3,
+  "equity": 2888.14,
+  "cash": 2286.58,
+  "open": 4,
   "trades": 169,
   "wins": 77,
   "winrate": 45.6,
-  "pnl_pct": 188.83,
-  "updated": "2026-12-05T14:34:17Z",
-  "runs": 653,
+  "pnl_pct": 188.81,
+  "updated": "2026-12-05T15:21:26Z",
+  "runs": 654,
   "sht_open": 0,
   "sht_trades": 160,
   "sht_pnl": 1933.41
@@ -4691,7 +4707,8 @@
   "will-bitcoin-dip-to-45000-by-december-31-2026-674-923-755-971-998-525-926-245-316-517-544-589-965-923-986-841-815-224-586-231-289-533-573": "2026-12-02T13:25:33Z",
   "will-bitcoin-dip-to-35000-by-december-31-2026-744-877-748-219-467-465-646-211-122-947-537-552-555-361-972-954-635-887-657-996-643": "2026-12-03T06:34:34Z",
   "will-bitcoin-dip-to-55000-by-december-31-2026-527-627-868-745-188-361-314-673-612-946-821-624-855-557-684-381-884-939-182-939-516": "2026-12-03T09:18:27Z",
-  "will-bitcoin-dip-to-50000-by-december-31-2026-454-325-222-878-949-487-451-853-523-111": "2026-12-04T08:19:19Z"
+  "will-bitcoin-dip-to-50000-by-december-31-2026-454-325-222-878-949-487-451-853-523-111": "2026-12-04T08:19:19Z",
+  "will-satoshi-move-any-bitcoin-in-2026": "2026-12-05T15:21:26Z"
  },
  "cal": [
   {
