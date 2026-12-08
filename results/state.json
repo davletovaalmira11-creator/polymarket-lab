@@ -1,30 +1,6 @@
 {
- "cash": 2415.534881860327,
+ "cash": 2726.769855340327,
  "positions": {
-  "will-bitcoin-dip-to-50k-in-november-2026": {
-   "question": "Will Bitcoin dip to $50,000 in November?",
-   "slug": "will-bitcoin-dip-to-50k-in-november-2026",
-   "outcome": "No",
-   "strategy": "fav",
-   "entry": 0.93,
-   "last": 0.9995,
-   "shares": 156.6,
-   "usd": 145.79,
-   "opened": "2026-11-24T21:16:05Z",
-   "epoch": 1795554965.032217
-  },
-  "will-ethereum-dip-to-1300-in-november-2026": {
-   "question": "Will Ethereum dip to $1,300 in November?",
-   "slug": "will-ethereum-dip-to-1300-in-november-2026",
-   "outcome": "No",
-   "strategy": "fav",
-   "entry": 0.9385,
-   "last": 0.999,
-   "shares": 155.18,
-   "usd": 145.79,
-   "opened": "2026-11-24T21:16:05Z",
-   "epoch": 1795554965.0322237
-  },
   "will-bitcoin-dip-to-55000-by-december-31-2026-527-627-868-745-188-361-314-673-612-946-821-624-855-557-684-381-884-939-182-939-516": {
    "question": "Will Bitcoin dip to $55,000 by December 31, 2026?",
    "slug": "will-bitcoin-dip-to-55000-by-december-31-2026-527-627-868-745-188-361-314-673-612-946-821-624-855-557-684-381-884-939-182-939-516",
@@ -2078,6 +2054,30 @@
    "opened": "2026-12-05T15:21:26Z",
    "closed": "2026-12-05T17:05:50Z",
    "reason": "стоп-лосс -10%"
+  },
+  {
+   "question": "Will Bitcoin dip to $50,000 in November?",
+   "slug": "will-bitcoin-dip-to-50k-in-november-2026",
+   "outcome": "No",
+   "entry": 0.93,
+   "exit": 0.9995,
+   "ret_pct": 7.27,
+   "strategy": "fav",
+   "opened": "2026-11-24T21:16:05Z",
+   "closed": "2026-12-08T22:29:23Z",
+   "reason": "макс. срок 14 дней"
+  },
+  {
+   "question": "Will Ethereum dip to $1,300 in November?",
+   "slug": "will-ethereum-dip-to-1300-in-november-2026",
+   "outcome": "No",
+   "entry": 0.9385,
+   "exit": 0.999,
+   "ret_pct": 6.25,
+   "strategy": "fav",
+   "opened": "2026-11-24T21:16:05Z",
+   "closed": "2026-12-08T22:29:23Z",
+   "reason": "макс. срок 14 дней"
   }
  ],
  "curve": [
@@ -4744,19 +4744,23 @@
   [
    "2026-12-08T11:20:00Z",
    2872.83
+  ],
+  [
+   "2026-12-08T22:29:26Z",
+   2872.51
   ]
  ],
- "runs": 669,
+ "runs": 670,
  "stats": {
-  "equity": 2872.83,
-  "cash": 2415.53,
-  "open": 3,
-  "trades": 170,
-  "wins": 77,
-  "winrate": 45.3,
-  "pnl_pct": 187.28,
-  "updated": "2026-12-08T11:20:00Z",
-  "runs": 669,
+  "equity": 2872.51,
+  "cash": 2726.77,
+  "open": 1,
+  "trades": 172,
+  "wins": 79,
+  "winrate": 45.9,
+  "pnl_pct": 187.25,
+  "updated": "2026-12-08T22:29:26Z",
+  "runs": 670,
   "sht_open": 0,
   "sht_trades": 160,
   "sht_pnl": 1933.41
