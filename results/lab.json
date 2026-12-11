@@ -1,72 +1,72 @@
 {
- "updated": "2026-12-10T08:32:56Z",
+ "updated": "2026-12-11T01:55:20Z",
  "status": "ready",
  "status_note": "База достаточна. Подтверждённых OOS закономерностей: 1 из 8 гипотез.",
  "settled_this_run": 0,
  "backfilled": 0,
- "base_up_rate": 0.47,
+ "base_up_rate": 0.46,
  "data": {
-  "windows": 2507,
-  "settled": 2507,
-  "snaps": 10562,
-  "span_h": 65.8,
+  "windows": 1742,
+  "settled": 1742,
+  "snaps": 7142,
+  "span_h": 48.5,
   "hist": 0
  },
  "model": {
-  "n": 254,
+  "n": 168,
   "is": {
-   "n": 196,
-   "brier": 0.169,
-   "acc": 76.0
+   "n": 137,
+   "brier": 0.1797,
+   "acc": 70.1
   },
   "oos": {
-   "n": 58,
-   "brier": 0.1585,
-   "acc": 75.9
+   "n": 31,
+   "brier": 0.1587,
+   "acc": 74.2
   },
   "mkt_cmp": {
-   "is": "мод 0.169 / рынок 0.1466",
-   "oos": "мод 0.1585 / рынок 0.1524"
+   "is": "мод 0.1797 / рынок 0.1511",
+   "oos": "мод 0.1587 / рынок 0.1605"
   },
   "mkt_brier": {
-   "is": 0.1466,
-   "oos": 0.1524
+   "is": 0.1511,
+   "oos": 0.1605
   },
   "blend": {
-   "is": 0.1521,
-   "oos": 0.1484
+   "is": 0.1594,
+   "oos": 0.154
   },
   "per_tag": {
    "sht15": {
-    "n": 103,
-    "brier": 0.1316,
-    "acc": 84.5
+    "n": 67,
+    "brier": 0.1373,
+    "acc": 83.6
    },
    "sht5": {
-    "n": 151,
-    "brier": 0.1905,
-    "acc": 70.2
+    "n": 101,
+    "brier": 0.2014,
+    "acc": 62.4
    }
   }
  },
  "rule": {
   "is": {
-   "n": 66,
-   "winrate": 37.9,
-   "pnl_r": 4.98,
-   "ev": 0.075
+   "n": 37,
+   "winrate": 37.8,
+   "pnl_r": 7.73,
+   "ev": 0.209
   },
   "oos": {
-   "n": 17,
-   "winrate": 58.8,
-   "pnl_r": 7.82,
-   "ev": 0.46
+   "n": 12,
+   "winrate": 58.3,
+   "pnl_r": 6.14,
+   "ev": 0.511
   },
   "total": {
-   "n": 83,
-   "winrate": 42.2,
-   "pnl_r": 12.8,
-   "ev": 0.154
+   "n": 49,
+   "winrate": 42.9,
+   "pnl_r": 13.87,
+   "ev": 0.283
   },
   "sample": [
    {
@@ -160,7 +160,7 @@
    {
     "t": 1794461798,
     "tag": "sht15",
-    "part": "oos",
+    "part": "is",
     "win": 0,
     "pnl": -1.0,
     "px": 0.245
@@ -171,19 +171,19 @@
   {
    "lo": 0.0,
    "hi": 0.05,
-   "n": 37,
-   "mkt": 0.012,
-   "real": 0.027,
-   "is_real": 0.043,
+   "n": 22,
+   "mkt": 0.009,
+   "real": 0.045,
+   "is_real": 0.059,
    "oos_real": null,
    "flag": false
   },
   {
    "lo": 0.05,
    "hi": 0.1,
-   "n": 13,
-   "mkt": 0.074,
-   "real": 0.077,
+   "n": 7,
+   "mkt": 0.076,
+   "real": 0.0,
    "is_real": null,
    "oos_real": null,
    "flag": false
@@ -191,9 +191,9 @@
   {
    "lo": 0.1,
    "hi": 0.15,
-   "n": 5,
-   "mkt": 0.129,
-   "real": 0.2,
+   "n": 3,
+   "mkt": 0.132,
+   "real": 0.0,
    "is_real": null,
    "oos_real": null,
    "flag": false
@@ -201,8 +201,8 @@
   {
    "lo": 0.15,
    "hi": 0.2,
-   "n": 9,
-   "mkt": 0.172,
+   "n": 4,
+   "mkt": 0.175,
    "real": 0.0,
    "is_real": null,
    "oos_real": null,
@@ -221,9 +221,9 @@
   {
    "lo": 0.25,
    "hi": 0.3,
-   "n": 8,
-   "mkt": 0.269,
-   "real": 0.375,
+   "n": 5,
+   "mkt": 0.267,
+   "real": 0.4,
    "is_real": null,
    "oos_real": null,
    "flag": false
@@ -231,8 +231,8 @@
   {
    "lo": 0.3,
    "hi": 0.35,
-   "n": 8,
-   "mkt": 0.326,
+   "n": 6,
+   "mkt": 0.328,
    "real": 0.5,
    "is_real": null,
    "oos_real": null,
@@ -241,9 +241,9 @@
   {
    "lo": 0.35,
    "hi": 0.4,
-   "n": 14,
-   "mkt": 0.368,
-   "real": 0.357,
+   "n": 10,
+   "mkt": 0.369,
+   "real": 0.5,
    "is_real": null,
    "oos_real": null,
    "flag": false
@@ -251,9 +251,9 @@
   {
    "lo": 0.4,
    "hi": 0.45,
-   "n": 8,
-   "mkt": 0.424,
-   "real": 0.625,
+   "n": 4,
+   "mkt": 0.425,
+   "real": 0.25,
    "is_real": null,
    "oos_real": null,
    "flag": false
@@ -261,29 +261,29 @@
   {
    "lo": 0.45,
    "hi": 0.5,
-   "n": 22,
-   "mkt": 0.479,
-   "real": 0.364,
-   "is_real": 0.368,
+   "n": 9,
+   "mkt": 0.474,
+   "real": 0.444,
+   "is_real": null,
    "oos_real": null,
    "flag": false
   },
   {
    "lo": 0.5,
    "hi": 0.55,
-   "n": 39,
-   "mkt": 0.519,
-   "real": 0.59,
-   "is_real": 0.667,
+   "n": 25,
+   "mkt": 0.524,
+   "real": 0.52,
+   "is_real": 0.6,
    "oos_real": null,
    "flag": false
   },
   {
    "lo": 0.55,
    "hi": 0.6,
-   "n": 17,
-   "mkt": 0.578,
-   "real": 0.647,
+   "n": 15,
+   "mkt": 0.577,
+   "real": 0.6,
    "is_real": null,
    "oos_real": null,
    "flag": false
@@ -291,9 +291,9 @@
   {
    "lo": 0.6,
    "hi": 0.65,
-   "n": 14,
-   "mkt": 0.636,
-   "real": 0.571,
+   "n": 9,
+   "mkt": 0.639,
+   "real": 0.556,
    "is_real": null,
    "oos_real": null,
    "flag": false
@@ -301,8 +301,8 @@
   {
    "lo": 0.65,
    "hi": 0.7,
-   "n": 8,
-   "mkt": 0.667,
+   "n": 4,
+   "mkt": 0.665,
    "real": 0.75,
    "is_real": null,
    "oos_real": null,
@@ -311,9 +311,9 @@
   {
    "lo": 0.7,
    "hi": 0.75,
-   "n": 9,
-   "mkt": 0.729,
-   "real": 0.889,
+   "n": 5,
+   "mkt": 0.736,
+   "real": 0.8,
    "is_real": null,
    "oos_real": null,
    "flag": false
@@ -321,8 +321,8 @@
   {
    "lo": 0.75,
    "hi": 0.8,
-   "n": 5,
-   "mkt": 0.775,
+   "n": 2,
+   "mkt": 0.79,
    "real": 1.0,
    "is_real": null,
    "oos_real": null,
@@ -331,9 +331,9 @@
   {
    "lo": 0.8,
    "hi": 0.85,
-   "n": 13,
+   "n": 8,
    "mkt": 0.816,
-   "real": 0.923,
+   "real": 0.875,
    "is_real": null,
    "oos_real": null,
    "flag": false
@@ -341,9 +341,9 @@
   {
    "lo": 0.85,
    "hi": 0.9,
-   "n": 9,
-   "mkt": 0.873,
-   "real": 0.778,
+   "n": 6,
+   "mkt": 0.878,
+   "real": 0.667,
    "is_real": null,
    "oos_real": null,
    "flag": false
@@ -351,8 +351,8 @@
   {
    "lo": 0.9,
    "hi": 0.95,
-   "n": 8,
-   "mkt": 0.926,
+   "n": 2,
+   "mkt": 0.925,
    "real": 1.0,
    "is_real": null,
    "oos_real": null,
@@ -361,7 +361,7 @@
   {
    "lo": 0.95,
    "hi": 1.0,
-   "n": 38,
+   "n": 30,
    "mkt": 0.989,
    "real": 1.0,
    "is_real": 1.0,
@@ -373,64 +373,64 @@
   {
    "tag": "sht15",
    "k": 1,
-   "n_up": 238,
-   "p_after_up": 0.613,
-   "n_dn": 289,
-   "p_after_dn": 0.322
+   "n_up": 172,
+   "p_after_up": 0.593,
+   "n_dn": 217,
+   "p_after_dn": 0.327
   },
   {
    "tag": "sht15",
    "k": 2,
-   "n_up": 146,
-   "p_after_up": 0.521,
-   "n_dn": 196,
-   "p_after_dn": 0.367
+   "n_up": 102,
+   "p_after_up": 0.471,
+   "n_dn": 146,
+   "p_after_dn": 0.37
   },
   {
    "tag": "sht15",
    "k": 3,
-   "n_up": 76,
-   "p_after_up": 0.579,
-   "n_dn": 124,
-   "p_after_dn": 0.29
+   "n_up": 48,
+   "p_after_up": 0.542,
+   "n_dn": 92,
+   "p_after_dn": 0.283
   },
   {
    "tag": "sht5",
    "k": 1,
-   "n_up": 938,
-   "p_after_up": 0.731,
-   "n_dn": 1040,
-   "p_after_dn": 0.243
+   "n_up": 627,
+   "p_after_up": 0.729,
+   "n_dn": 724,
+   "p_after_dn": 0.236
   },
   {
    "tag": "sht5",
    "k": 2,
-   "n_up": 685,
-   "p_after_up": 0.731,
-   "n_dn": 787,
-   "p_after_dn": 0.254
+   "n_up": 456,
+   "p_after_up": 0.73,
+   "n_dn": 553,
+   "p_after_dn": 0.251
   },
   {
    "tag": "sht5",
    "k": 3,
-   "n_up": 501,
-   "p_after_up": 0.687,
-   "n_dn": 587,
-   "p_after_dn": 0.305
+   "n_up": 333,
+   "p_after_up": 0.685,
+   "n_dn": 414,
+   "p_after_dn": 0.304
   }
  ],
  "hours": [
   {
    "hour": 0,
-   "n": 96,
-   "up_rate": 0.479,
+   "n": 52,
+   "up_rate": 0.558,
    "flag": false
   },
   {
    "hour": 1,
-   "n": 96,
-   "up_rate": 0.438,
-   "flag": false
+   "n": 57,
+   "up_rate": 0.333,
+   "flag": true
   },
   {
    "hour": 2,
@@ -470,137 +470,116 @@
   },
   {
    "hour": 8,
-   "n": 110,
-   "up_rate": 0.464,
+   "n": 88,
+   "up_rate": 0.409,
    "flag": false
   },
   {
    "hour": 9,
-   "n": 132,
-   "up_rate": 0.523,
+   "n": 88,
+   "up_rate": 0.534,
    "flag": false
   },
   {
    "hour": 10,
-   "n": 132,
-   "up_rate": 0.417,
+   "n": 88,
+   "up_rate": 0.477,
    "flag": false
   },
   {
    "hour": 11,
-   "n": 132,
-   "up_rate": 0.371,
-   "flag": false
+   "n": 88,
+   "up_rate": 0.318,
+   "flag": true
   },
   {
    "hour": 12,
-   "n": 132,
-   "up_rate": 0.424,
+   "n": 88,
+   "up_rate": 0.409,
    "flag": false
   },
   {
    "hour": 13,
-   "n": 132,
-   "up_rate": 0.477,
+   "n": 88,
+   "up_rate": 0.511,
    "flag": false
   },
   {
    "hour": 14,
-   "n": 132,
-   "up_rate": 0.477,
+   "n": 88,
+   "up_rate": 0.375,
    "flag": false
   },
   {
    "hour": 15,
-   "n": 113,
-   "up_rate": 0.389,
+   "n": 69,
+   "up_rate": 0.493,
    "flag": false
   },
   {
    "hour": 16,
-   "n": 96,
-   "up_rate": 0.469,
+   "n": 52,
+   "up_rate": 0.538,
    "flag": false
   },
   {
    "hour": 17,
-   "n": 96,
-   "up_rate": 0.615,
-   "flag": true
+   "n": 52,
+   "up_rate": 0.538,
+   "flag": false
   },
   {
    "hour": 18,
-   "n": 96,
-   "up_rate": 0.479,
+   "n": 52,
+   "up_rate": 0.423,
    "flag": false
   },
   {
    "hour": 19,
-   "n": 96,
-   "up_rate": 0.427,
+   "n": 52,
+   "up_rate": 0.385,
    "flag": false
   },
   {
    "hour": 20,
-   "n": 96,
-   "up_rate": 0.604,
-   "flag": true
+   "n": 52,
+   "up_rate": 0.462,
+   "flag": false
   },
   {
    "hour": 21,
-   "n": 96,
-   "up_rate": 0.448,
+   "n": 52,
+   "up_rate": 0.385,
    "flag": false
   },
   {
    "hour": 22,
-   "n": 96,
-   "up_rate": 0.354,
+   "n": 52,
+   "up_rate": 0.346,
    "flag": true
   },
   {
    "hour": 23,
-   "n": 96,
-   "up_rate": 0.521,
+   "n": 52,
+   "up_rate": 0.538,
    "flag": false
   }
  ],
  "streak_edge": {
   "probs": {
-   "after_up": 0.473,
-   "after_down": 0.489
+   "after_up": 0.478,
+   "after_down": 0.47
   },
   "n_est": {
-   "up": 849,
-   "down": 900
+   "up": 580,
+   "down": 634
   },
   "oos": {
-   "n": 6,
+   "n": 3,
    "winrate": 33.3,
-   "ev": 0.092
+   "ev": -0.099
   },
   "trades": [
-   {
-    "t": 1794448438,
-    "win": 1,
-    "pnl": 2.846,
-    "px": 0.255,
-    "tag": "sht15"
-   },
-   {
-    "t": 1794448438,
-    "win": 0,
-    "pnl": -1.0,
-    "px": 0.185,
-    "tag": "sht15"
-   },
-   {
-    "t": 1794461798,
-    "win": 0,
-    "pnl": -1.0,
-    "px": 0.245,
-    "tag": "sht15"
-   },
    {
     "t": 1794477200,
     "win": 0,
@@ -628,30 +607,30 @@
   {
    "name": "Модель точнее монетки",
    "note": "Brier < 0.25 на обеих половинах",
-   "is_n": 196,
-   "is_v": 0.169,
-   "oos_n": 58,
-   "oos_v": 0.1585,
+   "is_n": 137,
+   "is_v": 0.1797,
+   "oos_n": 31,
+   "oos_v": 0.1587,
    "ok": true,
    "status": "✅ подтверждено OOS"
   },
   {
    "name": "Модель конкурирует с рынком",
    "note": "Brier модель vs рынок (тот же снимок)",
-   "is_n": 196,
-   "is_v": "мод 0.169 / рынок 0.1466",
-   "oos_n": 58,
-   "oos_v": "мод 0.1585 / рынок 0.1524",
+   "is_n": 137,
+   "is_v": "мод 0.1797 / рынок 0.1511",
+   "oos_n": 31,
+   "oos_v": "мод 0.1587 / рынок 0.1605",
    "ok": false,
    "status": "❌ отвергнуто OOS"
   },
   {
    "name": "Правило «эдж ≥ 5%» с положительным EV",
    "note": "бэктест по снимкам, 1 сделка на окно",
-   "is_n": 66,
-   "is_v": "EV 0.075 R",
-   "oos_n": 17,
-   "oos_v": "EV 0.46 R",
+   "is_n": 37,
+   "is_v": "EV 0.209 R",
+   "oos_n": 12,
+   "oos_v": "EV 0.511 R",
    "ok": false,
    "status": "⏳ копим данные"
   },
@@ -663,7 +642,7 @@
    "oos_n": 0,
    "oos_v": "бинов с флагом: 0",
    "ok": false,
-   "status": "❌ отвергнуто OOS"
+   "status": "⏳ копим данные"
   },
   {
    "name": "Стрики не дают эджа (эффективность)",
@@ -678,16 +657,16 @@
   {
    "name": "Смесь 50/50 модели и рынка бьёт обоих",
    "note": "Brier смеси < min(модель, рынок) на обеих половинах",
-   "is_n": 196,
-   "is_v": 0.1521,
-   "oos_n": 58,
-   "oos_v": 0.1484,
+   "is_n": 137,
+   "is_v": 0.1594,
+   "oos_n": 31,
+   "oos_v": 0.154,
    "ok": false,
    "status": "❌ отвергнуто OOS"
   },
   {
    "name": "Время суток не влияет на исход Up/Down",
-   "note": "уклонения >= 10пп от базы при n >= 50 в часе: 5:00 UTC, 7:00 UTC, 17:00 UTC",
+   "note": "уклонения >= 10пп от базы при n >= 50 в часе: 1:00 UTC, 5:00 UTC, 7:00 UTC",
    "is_n": 24,
    "is_v": "уклонений: 5",
    "oos_n": 24,
@@ -697,11 +676,11 @@
   },
   {
    "name": "Стрик-эдж: рынок недооценивает моментум",
-   "note": "вероятности из старых 70% данных, сделки только на новых 30%; P(Up|после Up)=0.473, P(Up|после Down)=0.489",
-   "is_n": 1749,
-   "is_v": "P(up|up)=0.473",
-   "oos_n": 6,
-   "oos_v": 0.092,
+   "note": "вероятности из старых 70% данных, сделки только на новых 30%; P(Up|после Up)=0.478, P(Up|после Down)=0.47",
+   "is_n": 1214,
+   "is_v": "P(up|up)=0.478",
+   "oos_n": 3,
+   "oos_v": -0.099,
    "ok": false,
    "status": "⏳ копим данные"
   }
