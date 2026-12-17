@@ -1,25 +1,13 @@
 {
- "cash": 2583.1441700733108,
+ "cash": 2728.742276223311,
  "positions": {
-  "will-bitcoin-dip-to-55000-by-december-31-2026-527-627-868-745-188-361-314-673-612-946-821-624-855-557-684-381-884-939-182-939-516": {
-   "question": "Will Bitcoin dip to $55,000 by December 31, 2026?",
-   "slug": "will-bitcoin-dip-to-55000-by-december-31-2026-527-627-868-745-188-361-314-673-612-946-821-624-855-557-684-381-884-939-182-939-516",
-   "outcome": "Yes",
-   "strategy": "fav",
-   "entry": 0.865,
-   "last": 0.865,
-   "shares": 168.49,
-   "usd": 145.89,
-   "opened": "2026-12-03T09:18:27Z",
-   "epoch": 1796289507.698279
-  },
   "will-bitcoin-dip-to-30000-by-december-31-2026-971-191-116-343-999-758-299-813-237": {
    "question": "Will Bitcoin dip to $30,000 by December 31, 2026?",
    "slug": "will-bitcoin-dip-to-30000-by-december-31-2026-971-191-116-343-999-758-299-813-237",
    "outcome": "No",
    "strategy": "fav",
    "entry": 0.9285,
-   "last": 0.953,
+   "last": 0.9595,
    "shares": 154.53,
    "usd": 143.63,
    "opened": "2026-12-16T09:47:59Z",
@@ -2089,6 +2077,18 @@
    "strategy": "fav",
    "opened": "2026-11-24T21:16:05Z",
    "closed": "2026-12-08T22:29:23Z",
+   "reason": "макс. срок 14 дней"
+  },
+  {
+   "question": "Will Bitcoin dip to $55,000 by December 31, 2026?",
+   "slug": "will-bitcoin-dip-to-55000-by-december-31-2026-527-627-868-745-188-361-314-673-612-946-821-624-855-557-684-381-884-939-182-939-516",
+   "outcome": "Yes",
+   "entry": 0.865,
+   "exit": 0.865,
+   "ret_pct": -0.2,
+   "strategy": "fav",
+   "opened": "2026-12-03T09:18:27Z",
+   "closed": "2026-12-17T14:25:38Z",
    "reason": "макс. срок 14 дней"
   }
  ],
@@ -4820,19 +4820,23 @@
   [
    "2026-12-17T07:13:03Z",
    2876.16
+  ],
+  [
+   "2026-12-17T14:25:40Z",
+   2877.01
   ]
  ],
- "runs": 685,
+ "runs": 686,
  "stats": {
-  "equity": 2876.16,
-  "cash": 2583.14,
-  "open": 2,
-  "trades": 172,
+  "equity": 2877.01,
+  "cash": 2728.74,
+  "open": 1,
+  "trades": 173,
   "wins": 79,
-  "winrate": 45.9,
-  "pnl_pct": 187.62,
-  "updated": "2026-12-17T07:13:03Z",
-  "runs": 685,
+  "winrate": 45.7,
+  "pnl_pct": 187.7,
+  "updated": "2026-12-17T14:25:40Z",
+  "runs": 686,
   "sht_open": 0,
   "sht_trades": 160,
   "sht_pnl": 1933.41
