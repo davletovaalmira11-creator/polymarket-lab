@@ -1,19 +1,6 @@
 {
- "cash": 2728.742276223311,
- "positions": {
-  "will-bitcoin-dip-to-30000-by-december-31-2026-971-191-116-343-999-758-299-813-237": {
-   "question": "Will Bitcoin dip to $30,000 by December 31, 2026?",
-   "slug": "will-bitcoin-dip-to-30000-by-december-31-2026-971-191-116-343-999-758-299-813-237",
-   "outcome": "No",
-   "strategy": "fav",
-   "entry": 0.9285,
-   "last": 0.998,
-   "shares": 154.53,
-   "usd": 143.63,
-   "opened": "2026-12-16T09:47:59Z",
-   "epoch": 1797414479.8031933
-  }
- },
+ "cash": 2882.886183018311,
+ "positions": {},
  "closed": [
   {
    "question": "Bitcoin Up or Down - November 8, 4:30AM-4:45AM ET",
@@ -2089,6 +2076,18 @@
    "strategy": "fav",
    "opened": "2026-12-03T09:18:27Z",
    "closed": "2026-12-17T14:25:38Z",
+   "reason": "макс. срок 14 дней"
+  },
+  {
+   "question": "Will Bitcoin dip to $30,000 by December 31, 2026?",
+   "slug": "will-bitcoin-dip-to-30000-by-december-31-2026-971-191-116-343-999-758-299-813-237",
+   "outcome": "No",
+   "entry": 0.9285,
+   "exit": 0.9985,
+   "ret_pct": 7.34,
+   "strategy": "fav",
+   "opened": "2026-12-16T09:47:59Z",
+   "closed": "2026-12-30T15:45:16Z",
    "reason": "макс. срок 14 дней"
   }
  ],
@@ -5048,19 +5047,23 @@
   [
    "2026-12-30T07:54:15Z",
    2882.96
+  ],
+  [
+   "2026-12-30T15:45:18Z",
+   2882.89
   ]
  ],
- "runs": 742,
+ "runs": 743,
  "stats": {
-  "equity": 2882.96,
-  "cash": 2728.74,
-  "open": 1,
-  "trades": 173,
-  "wins": 79,
-  "winrate": 45.7,
-  "pnl_pct": 188.3,
-  "updated": "2026-12-30T07:54:15Z",
-  "runs": 742,
+  "equity": 2882.89,
+  "cash": 2882.89,
+  "open": 0,
+  "trades": 174,
+  "wins": 80,
+  "winrate": 46.0,
+  "pnl_pct": 188.29,
+  "updated": "2026-12-30T15:45:18Z",
+  "runs": 743,
   "sht_open": 0,
   "sht_trades": 160,
   "sht_pnl": 1933.41
