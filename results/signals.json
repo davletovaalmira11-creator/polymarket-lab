@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T17:16:45Z",
+ "updated": "2026-12-31T22:42:55Z",
  "scanned": 200,
  "signals": [
   {
@@ -9,12 +9,12 @@
    "outcome": "-",
    "price": 0,
    "edge": 0,
-   "note": "объём 24ч 7152 против среднего 1207",
-   "liq": 161233,
+   "note": "объём 24ч 7152 против среднего 1206",
+   "liq": 161228,
    "v24": 7152,
    "z": 0.0,
    "end": "2027-01-01",
-   "days_left": 0.3,
+   "days_left": 0.1,
    "tradeable": false
   },
   {
@@ -24,12 +24,27 @@
    "outcome": "-",
    "price": 0,
    "edge": 0,
-   "note": "объём 24ч 36399 против среднего 10314",
-   "liq": 154749,
-   "v24": 36399,
+   "note": "объём 24ч 32269 против среднего 10641",
+   "liq": 150744,
+   "v24": 32269,
    "z": 0.0,
    "end": "2027-01-01",
-   "days_left": 0.3,
+   "days_left": 0.1,
+   "tradeable": false
+  },
+  {
+   "strategy": "vols",
+   "slug": "will-satoshis-identity-be-revealed-by-december-31",
+   "question": "Will Satoshi's identity be revealed by December 31?",
+   "outcome": "-",
+   "price": 0,
+   "edge": 0,
+   "note": "объём 24ч 122397 против среднего 21636",
+   "liq": 137894,
+   "v24": 122397,
+   "z": 0.0,
+   "end": "2027-01-01",
+   "days_left": 0.1,
    "tradeable": false
   }
  ]
